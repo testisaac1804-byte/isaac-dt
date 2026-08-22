@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manufacturing — Design &amp; Technology</title>
+<style>
+:root { --ink: #212121; --muted: #5f6368; --line: #e0e0e0; --accent: #1a73e8; --dark: #303033; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; color: var(--ink); background: #f5f5f5; }
+header { background: var(--dark); color: #fff; padding: 18px 28px; display: flex; align-items: baseline; gap: 16px; }
+header .site-name { font-size: 1.25rem; font-weight: 700; }
+header .site-sub { font-size: 0.85rem; color: #bbb; }
+.layout { display: flex; max-width: 1200px; margin: 0 auto; min-height: calc(100vh - 64px); }
+nav.side { width: 250px; flex-shrink: 0; background: #fff; border-right: 1px solid var(--line); padding: 18px 10px 40px; position: sticky; top: 0; align-self: flex-start; max-height: 100vh; overflow-y: auto; }
+.nav-link { display: block; padding: 7px 12px; margin: 1px 0; border-radius: 6px; text-decoration: none; color: var(--ink); font-size: 0.92rem; }
+.nav-link:hover { background: #f1f3f4; }
+.nav-link.active { background: #e8f0fe; color: var(--accent); font-weight: 600; }
+main { flex: 1; padding: 32px 40px 80px; background: #fff; min-width: 0; }
+h1 { font-size: 2rem; margin-bottom: 6px; }
+.breadcrumb { color: var(--muted); font-size: 0.85rem; margin-bottom: 22px; }
+.breadcrumb a { color: var(--muted); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.content { font-size: 1.02rem; line-height: 1.65; }
+.content p { margin: 12px 0; }
+.content h2 { font-size: 1.45rem; margin: 30px 0 12px; padding-bottom: 6px; border-bottom: 2px solid #f0f0f0; }
+.content h3 { font-size: 1.2rem; margin: 22px 0 8px; }
+.content ul, .content ol { margin: 10px 0 10px 26px; }
+.content li { margin: 4px 0; }
+.content img { max-width: 100%; height: auto; border-radius: 6px; margin: 10px 0; }
+.content table { border-collapse: collapse; margin: 14px 0; width: 100%; }
+.content th, .content td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; }
+.content th { background: #f8f9fa; }
+.content code { background: #f1f3f4; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+.content pre { background: #2d2d2d; color: #f8f8f2; padding: 16px; border-radius: 8px; overflow-x: auto; }
+.content pre code { background: none; color: inherit; }
+.content blockquote { border-left: 4px solid var(--accent); padding: 6px 16px; margin: 14px 0; color: var(--muted); background: #f8f9fa; }
+.content a { color: var(--accent); }
+.embed-wrap { position: relative; margin: 18px 0; }
+.embed-wrap iframe { width: 100%; height: 560px; border: 1px solid var(--line); border-radius: 8px; }
+.embed-wrap.video iframe { height: 380px; }
+footer { border-top: 1px solid var(--line); color: #999; font-size: 0.82rem; padding: 18px 28px; text-align: center; background: #fff; }
+@media (max-width: 820px) {
+  .layout { flex-direction: column; }
+  nav.side { width: 100%; position: static; max-height: none; border-right: none; border-bottom: 1px solid var(--line); }
+  main { padding: 20px; }
+}
+</style>
+</head>
+<body>
+<header><span class="site-name">Design &amp; Technology</span><span class="site-sub">Island School</span></header>
+<div class="layout">
+<nav class="side"><a class="nav-link " style="padding-left:10px;" href="index.html">Home</a>
+<a class="nav-link " style="padding-left:10px;" href="designing.html">Designing</a>
+<a class="nav-link " style="padding-left:26px;" href="designing--designing.html">Designing</a>
+<a class="nav-link " style="padding-left:26px;" href="designing--drawing-skills.html">Drawing Skills</a>
+<a class="nav-link " style="padding-left:26px;" href="designing--modelling-skills.html">Modelling Skills</a>
+<a class="nav-link " style="padding-left:10px;" href="m-y-p.html">M Y P</a>
+<a class="nav-link " style="padding-left:26px;" href="m-y-p--yr-9-aluminium-project.html">Yr 9 Aluminium Project</a>
+<a class="nav-link " style="padding-left:26px;" href="m-y-p--yr-9-aluminium-assessment.html">Yr 9 Aluminium Assessment</a>
+<a class="nav-link " style="padding-left:26px;" href="m-y-p--yr-9-cad-cam-aid-project.html">Yr 9 CAD CAM Aid Project</a>
+<a class="nav-link " style="padding-left:26px;" href="m-y-p--yr-9-cad-cam-aid-assessment.html">Yr 9 CAD CAM Aid Assessment</a>
+<a class="nav-link " style="padding-left:10px;" href="igcse.html">IGCSE</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--igcse.html">IGCSE</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--project-ideas.html">Project Ideas</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--coursework-guide.html">Coursework Guide</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--exam-content.html">Exam Content</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--coursework-assessment.html">Coursework Assessment</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--exam-preppast-papers.html">Exam Prep/Past Papers</a>
+<a class="nav-link " style="padding-left:10px;" href="materials.html">Materials</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--material-properties.html">Material Properties</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--woods.html">Woods</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--plastics.html">Plastics</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--metals.html">Metals</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--composites.html">Composites</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--smart-materials.html">Smart Materials</a>
+<a class="nav-link " style="padding-left:10px;" href="processes.html">Processes</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--marking-out-tools.html">Marking Out Tools</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--cutting-tools.html">Cutting Tools</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--holding-devices.html">Holding Devices</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--workshop-machines.html">Workshop Machines</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--industrial-processes.html">Industrial Processes</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--joining-materials.html">Joining Materials</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--finishing.html">Finishing</a>
+<a class="nav-link " style="padding-left:10px;" href="electronics.html">Electronics</a>
+<a class="nav-link " style="padding-left:10px;" href="fusion-360.html">Fusion 360</a>
+<a class="nav-link " style="padding-left:26px;" href="fusion-360--fusion-360.html">Fusion 360</a>
+<a class="nav-link " style="padding-left:26px;" href="fusion-360--fusion-360-challenges.html">Fusion 360 Challenges</a>
+<a class="nav-link " style="padding-left:26px;" href="fusion-360--illustrator.html">Illustrator</a>
+<a class="nav-link " style="padding-left:10px;" href="microbit.html">Microbit</a>
+<a class="nav-link " style="padding-left:26px;" href="microbit--microbit.html">Microbit</a>
+<a class="nav-link " style="padding-left:26px;" href="microbit--microbit-example-programs.html">Microbit Example Programs</a>
+<a class="nav-link " style="padding-left:26px;" href="microbit--microbit-challenges.html">Microbit Challenges</a>
+<a class="nav-link " style="padding-left:10px;" href="arduino.html">Arduino</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino.html">Arduino</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino-outputs.html">Arduino Outputs</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino-inputs.html">Arduino Inputs</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino-analogue-outputs.html">Arduino Analogue Outputs</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino-analogue-inputs.html">Arduino Analogue Inputs</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino-neopixels.html">Arduino Neopixels</a>
+<a class="nav-link active" style="padding-left:10px;" href="manufacturing.html">Manufacturing</a></nav>
+<main>
+<div class="breadcrumb"><a href="index.html">Home</a> / Manufacturing</div>
+<h1>Manufacturing</h1>
+<div class="content">
+<p><img alt="Image 1" src="https://lh3.googleusercontent.com/sitesv/AG8ngQXfkFeW82g-FqNsr8TtndONmcdK8CH86mEEoFPSvj1XyBFIJ8oGx_bTTJrc-u2RLSdrL6vucbAsG6t4_Bpr8sSRh5JeENNpScmkfmG7NzSo-q8zUkU9suzLH6cVTbZmMFauDRJyxPe_X4yv17BmNflZx_f3SDxq7LSdQCvyGheWVAeuALNUMuqVoDDPK9NYMl6QsHKrtRWi87Ebz37SQFLTEku8wxJQ1kbtIXbw3NE=w1280"/></p>
+<p><strong>Manufacturing</strong></p>
+<p><strong>Library</strong></p>
+<p>Use these videos to know how to manufacture different components for your project.</p>
+<p><a href="https://drive.google.com/file/d/1oZV0RRiP0NkogaR1kWIpSYZQGMGqdX40/view"><img alt="Image 2" src="https://lh3.googleusercontent.com/sitesv/AG8ngQWyGF51NukSqpAl6NJQQ6pWEl9DFc2KyWEkxtQkxMkvrA68lKDoDJp6A7HMAvoKp50KG6RbBek3Rcc5NJG8W0fECfiC0j-RfMF7s-fP0VUpn7waUXC2MLHYx3PdNCqW9eALu7jDvMaL6zg-iX_K6XNqU9TAEwUIpO1VuWqymwbAtFDplEX39zkbdejPsI1TVoxp4znb2oznGL6Kbh2TjVgvvAVM-nC8CrJBcN2t=w1280"/></a></p>
+<p><strong>Bending Acrylic using a line bender</strong></p>
+<p><a href="https://www.google.com/url?q=https://drive.google.com/file/d/1oZV0RRiP0NkogaR1kWIpSYZQGMGqdX40/view?usp%3Dsharing&amp;sa=D&amp;source=editors&amp;ust=1641815370841006&amp;usg=AOvVaw1d6mKlPrpeC9Nksdfhe8Cg"><img alt="Image 3" src="https://lh3.googleusercontent.com/sitesv/AG8ngQVoSyvyzQZ5DzBrnVPV7EibmLK61S87OttCq8lKYoDI66tGcW65HqQhnnrJ3Vbk-EF0cckGrNRBadkGcCP72RU_sqB53PNuqw4XQIihPmSRa1vJXkRT2OnvV4MX7dJjhUw_OZHz-bJjonu-koV_WRPqBbQfhg0nlXX1u6Kgywid-tkx0qMZ_YaO0y42k8o8lJ1VaEoDTl3rszvk6suqSqGhtDvKHNHAaVBHUe9Z7WY=w1280"/></a></p>
+<p><strong>Bending Acrylic using a convection ove</strong><strong>n</strong></p>
+<p><a href="https://drive.google.com/file/d/1ltQDSe1JPFfjxOYr3JZLGQAR5joOHIHr/view"><img alt="Image 4" src="https://lh3.googleusercontent.com/sitesv/AG8ngQXEAy_jzLA2pesKn3985cyTrJVIEj77QEmdxQzj-m_hs5fdpixqheYw-73kCbI4VnBNhARf9nIkR1qv8qA36pwzQHrdRUHO8R3p4h4CL2Wo2nAsPW75CRI1C5L2VwXF8A6sAhyZDv4-hzvBl3fURqMcGFqKNuoFYuZlo4KeC7J9vuJPh3h9ejwZPG1N83dajo0pSvYMu135gxLshoaAHFX_HJzJDRoWsXYe8y9-dgY=w1280"/></a></p>
+<p><strong>Illustrator to Laser cutter</strong></p>
+<p><a href="https://drive.google.com/file/d/1ltQDSe1JPFfjxOYr3JZLGQAR5joOHIHr/view?usp=sharing"><img alt="Image 5" src="https://lh3.googleusercontent.com/sitesv/AG8ngQVPwJiqANhllHY9UQ6swOHoXfD-Ftr9u8geN9cw39ifBhE-qUSD4sOZt6jzVA6HLEwmvN4fAZqSv6x21kJONuuNg5KhlF87g6-LTnGX2bhsQ8RtM9Gwe_mju-uTRYPgUc4iB-O1qPQE167hlY-alrtiRv7Wl_sINxaVlrP1mgKRshCbZSt82Zimqyrc398Be910ObM1rIiUQI2wxP_nIansVVN-NFYTE0ofQJd2BxM=w1280"/></a></p>
+<p><strong>Laser Cutting</strong></p>
+
+</div>
+</main>
+</div>
+<footer>Design &amp; Technology — Island School study resource</footer>
+</body>
+</html>

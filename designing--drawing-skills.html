@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drawing Skills — Design &amp; Technology</title>
+<style>
+:root { --ink: #212121; --muted: #5f6368; --line: #e0e0e0; --accent: #1a73e8; --dark: #303033; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; color: var(--ink); background: #f5f5f5; }
+header { background: var(--dark); color: #fff; padding: 18px 28px; display: flex; align-items: baseline; gap: 16px; }
+header .site-name { font-size: 1.25rem; font-weight: 700; }
+header .site-sub { font-size: 0.85rem; color: #bbb; }
+.layout { display: flex; max-width: 1200px; margin: 0 auto; min-height: calc(100vh - 64px); }
+nav.side { width: 250px; flex-shrink: 0; background: #fff; border-right: 1px solid var(--line); padding: 18px 10px 40px; position: sticky; top: 0; align-self: flex-start; max-height: 100vh; overflow-y: auto; }
+.nav-link { display: block; padding: 7px 12px; margin: 1px 0; border-radius: 6px; text-decoration: none; color: var(--ink); font-size: 0.92rem; }
+.nav-link:hover { background: #f1f3f4; }
+.nav-link.active { background: #e8f0fe; color: var(--accent); font-weight: 600; }
+main { flex: 1; padding: 32px 40px 80px; background: #fff; min-width: 0; }
+h1 { font-size: 2rem; margin-bottom: 6px; }
+.breadcrumb { color: var(--muted); font-size: 0.85rem; margin-bottom: 22px; }
+.breadcrumb a { color: var(--muted); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.content { font-size: 1.02rem; line-height: 1.65; }
+.content p { margin: 12px 0; }
+.content h2 { font-size: 1.45rem; margin: 30px 0 12px; padding-bottom: 6px; border-bottom: 2px solid #f0f0f0; }
+.content h3 { font-size: 1.2rem; margin: 22px 0 8px; }
+.content ul, .content ol { margin: 10px 0 10px 26px; }
+.content li { margin: 4px 0; }
+.content img { max-width: 100%; height: auto; border-radius: 6px; margin: 10px 0; }
+.content table { border-collapse: collapse; margin: 14px 0; width: 100%; }
+.content th, .content td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; }
+.content th { background: #f8f9fa; }
+.content code { background: #f1f3f4; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+.content pre { background: #2d2d2d; color: #f8f8f2; padding: 16px; border-radius: 8px; overflow-x: auto; }
+.content pre code { background: none; color: inherit; }
+.content blockquote { border-left: 4px solid var(--accent); padding: 6px 16px; margin: 14px 0; color: var(--muted); background: #f8f9fa; }
+.content a { color: var(--accent); }
+.embed-wrap { position: relative; margin: 18px 0; }
+.embed-wrap iframe { width: 100%; height: 560px; border: 1px solid var(--line); border-radius: 8px; }
+.embed-wrap.video iframe { height: 380px; }
+footer { border-top: 1px solid var(--line); color: #999; font-size: 0.82rem; padding: 18px 28px; text-align: center; background: #fff; }
+@media (max-width: 820px) {
+  .layout { flex-direction: column; }
+  nav.side { width: 100%; position: static; max-height: none; border-right: none; border-bottom: 1px solid var(--line); }
+  main { padding: 20px; }
+}
+</style>
+</head>
+<body>
+<header><span class="site-name">Design &amp; Technology</span><span class="site-sub">Island School</span></header>
+<div class="layout">
+<nav class="side"><a class="nav-link " style="padding-left:10px;" href="index.html">Home</a>
+<a class="nav-link " style="padding-left:10px;" href="designing.html">Designing</a>
+<a class="nav-link " style="padding-left:26px;" href="designing--designing.html">Designing</a>
+<a class="nav-link active" style="padding-left:26px;" href="designing--drawing-skills.html">Drawing Skills</a>
+<a class="nav-link " style="padding-left:26px;" href="designing--modelling-skills.html">Modelling Skills</a>
+<a class="nav-link " style="padding-left:10px;" href="m-y-p.html">M Y P</a>
+<a class="nav-link " style="padding-left:26px;" href="m-y-p--yr-9-aluminium-project.html">Yr 9 Aluminium Project</a>
+<a class="nav-link " style="padding-left:26px;" href="m-y-p--yr-9-aluminium-assessment.html">Yr 9 Aluminium Assessment</a>
+<a class="nav-link " style="padding-left:26px;" href="m-y-p--yr-9-cad-cam-aid-project.html">Yr 9 CAD CAM Aid Project</a>
+<a class="nav-link " style="padding-left:26px;" href="m-y-p--yr-9-cad-cam-aid-assessment.html">Yr 9 CAD CAM Aid Assessment</a>
+<a class="nav-link " style="padding-left:10px;" href="igcse.html">IGCSE</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--igcse.html">IGCSE</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--project-ideas.html">Project Ideas</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--coursework-guide.html">Coursework Guide</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--exam-content.html">Exam Content</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--coursework-assessment.html">Coursework Assessment</a>
+<a class="nav-link " style="padding-left:26px;" href="igcse--exam-preppast-papers.html">Exam Prep/Past Papers</a>
+<a class="nav-link " style="padding-left:10px;" href="materials.html">Materials</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--material-properties.html">Material Properties</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--woods.html">Woods</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--plastics.html">Plastics</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--metals.html">Metals</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--composites.html">Composites</a>
+<a class="nav-link " style="padding-left:26px;" href="materials--smart-materials.html">Smart Materials</a>
+<a class="nav-link " style="padding-left:10px;" href="processes.html">Processes</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--marking-out-tools.html">Marking Out Tools</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--cutting-tools.html">Cutting Tools</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--holding-devices.html">Holding Devices</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--workshop-machines.html">Workshop Machines</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--industrial-processes.html">Industrial Processes</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--joining-materials.html">Joining Materials</a>
+<a class="nav-link " style="padding-left:26px;" href="processes--finishing.html">Finishing</a>
+<a class="nav-link " style="padding-left:10px;" href="electronics.html">Electronics</a>
+<a class="nav-link " style="padding-left:10px;" href="fusion-360.html">Fusion 360</a>
+<a class="nav-link " style="padding-left:26px;" href="fusion-360--fusion-360.html">Fusion 360</a>
+<a class="nav-link " style="padding-left:26px;" href="fusion-360--fusion-360-challenges.html">Fusion 360 Challenges</a>
+<a class="nav-link " style="padding-left:26px;" href="fusion-360--illustrator.html">Illustrator</a>
+<a class="nav-link " style="padding-left:10px;" href="microbit.html">Microbit</a>
+<a class="nav-link " style="padding-left:26px;" href="microbit--microbit.html">Microbit</a>
+<a class="nav-link " style="padding-left:26px;" href="microbit--microbit-example-programs.html">Microbit Example Programs</a>
+<a class="nav-link " style="padding-left:26px;" href="microbit--microbit-challenges.html">Microbit Challenges</a>
+<a class="nav-link " style="padding-left:10px;" href="arduino.html">Arduino</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino.html">Arduino</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino-outputs.html">Arduino Outputs</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino-inputs.html">Arduino Inputs</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino-analogue-outputs.html">Arduino Analogue Outputs</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino-analogue-inputs.html">Arduino Analogue Inputs</a>
+<a class="nav-link " style="padding-left:26px;" href="arduino--arduino-neopixels.html">Arduino Neopixels</a>
+<a class="nav-link " style="padding-left:10px;" href="manufacturing.html">Manufacturing</a></nav>
+<main>
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="designing.html">Designing</a> / Drawing Skills</div>
+<h1>Drawing Skills</h1>
+<div class="content">
+<p><img alt="Image 1" src="https://lh3.googleusercontent.com/sitesv/AG8ngQVfaDS7n6dPA0S2ytH_GYWzn8Qxjfczb5RS5cHzlldFCynoOZwTJJd0RofVoK-y9BRoppxYLvxmfzZC1N3WL5H_kLtp2Oz23SlBcn0gOy_P4qYyhHEk0tJv2-hnIr6dCcbGWfw92SjG5Kkw_2ObqsmOIDpVzAUl3Rdid1YsrZ5ZpnuvnsbJxilRcbx8JDUi8hixUHFjfomLe7BClam5EkO3HQ0wWfPXggvwkRVpB-M=w1280"/></p>
+<p><strong>Drawing Skills</strong></p>
+<p><strong>Mr Isaacs' Drawing and Rendering Videos'</strong></p>
+<p>Basic Isometric Drawing</p>
+<p><img alt="Image 2" loading="lazy" src="assets/img/0187c0ad7ed1.png"/>Isometric Drawing.mp4</p>
+<p><strong>Isometric Curves and Cylinders</strong></p>
+<p><img alt="Image 3" loading="lazy" src="assets/img/0187c0ad7ed1.png"/>Isometric Drawing - Curves and Cylinders.mp4</p>
+<p><strong>Drawing with primitives</strong></p>
+<p><img alt="Image 4" loading="lazy" src="assets/img/0187c0ad7ed1.png"/>Drawing with Primitives.mp4</p>
+<p><strong>Basic Rendering</strong></p>
+<p><img alt="Image 5" loading="lazy" src="assets/img/0187c0ad7ed1.png"/>Basic Rendering 1.mp4</p>
+<p><strong>Rendering</strong><strong>Multiple sides</strong></p>
+<p><img alt="Image 6" loading="lazy" src="assets/img/0187c0ad7ed1.png"/>Multiple Sides Rendering 2.mp4</p>
+<p><strong>Rendering</strong><strong>Curves</strong></p>
+<p><img alt="Image 7" loading="lazy" src="assets/img/0187c0ad7ed1.png"/>Curves and cylinder rendering 3.mp4</p>
+<p><strong>Enhancing using Thin line, Thick line</strong></p>
+<p><img alt="Image 8" loading="lazy" src="assets/img/0187c0ad7ed1.png"/>Enhancing_ Backgrounds.mp4</p>
+<p><strong>Enhancing using</strong><strong>Backgrounds</strong></p>
+<p><img alt="Image 9" loading="lazy" src="assets/img/0187c0ad7ed1.png"/>Enhancing_ Backgrounds.mp4</p>
+<p><strong>Basic</strong><strong>Perspective Drawing</strong></p>
+<p><img alt="Image 10" loading="lazy" src="assets/img/0187c0ad7ed1.png"/>Basic Perspective Drawing.mp4</p>
+<p><strong>Complex Perspective Drawing</strong></p>
+<p><img alt="Image 11" loading="lazy" src="assets/img/0187c0ad7ed1.png"/>Complex 2 Point Perspective.mp4</p>
+<p><strong>Drawing Tutorial</strong><strong>Videos'</strong></p>
+<p><strong>Basic Isometric</strong></p>
+<p><a href="https://www.youtube.com/watch?v=WhSJDrp4eOE">Video 45</a></p>
+<p><strong>Isometric Curves</strong></p>
+<p><a href="https://www.youtube.com/watch?v=U-3oPXu4o9k">Video 46</a></p>
+<p><strong>Perfect Isometric Circles</strong></p>
+<p><a href="https://www.youtube.com/watch?v=zuUw3UMmGjc">Video 47</a></p>
+<p><strong>Intro to Perspective</strong></p>
+<p><a href="https://www.youtube.com/watch?v=ePv-9mVnTVk">Video 48</a></p>
+<p><strong>Sketching in Perspective</strong></p>
+<p><a href="https://www.youtube.com/watch?v=yD7gnZu8M6s">Video 49</a></p>
+<p><strong>Renderin</strong><strong>g Tutorial Videos'</strong></p>
+<p><strong>Rendering</strong></p>
+<p><a href="https://www.youtube.com/watch?v=XOk652I6Djo">Video 50</a></p>
+<p><strong>Shadows</strong></p>
+<p><a href="https://www.youtube.com/watch?v=IDrnj8BPp9w">Video 51</a></p>
+<p><strong>Thin line, Thick line</strong></p>
+<p><a href="https://www.youtube.com/watch?v=fqtf18Win0o">Video 52</a></p>
+<p><strong>Orthographic Projections Video</strong></p>
+<p><strong>Why we use it</strong></p>
+<p><a href="https://www.youtube.com/watch?v=2YtdGVzDFkw">Video 53</a></p>
+<p><strong>1st Vs 3rd Angle</strong></p>
+<p><a href="https://www.youtube.com/watch?v=yGjVnXgUpQM">Video 54</a></p>
+<p><strong>Requirements</strong></p>
+<p><a href="https://www.youtube.com/watch?v=aYZn018E2Ok">Video 55</a></p>
+<p><strong>How to draw 3rd angle</strong></p>
+<p><a href="https://www.youtube.com/watch?v=8wM5-1iTQ3Q">Video 56</a></p>
+<p><strong>Dimensioning</strong></p>
+<p><a href="https://www.youtube.com/watch?v=YVYeETOZ2ko">Video 57</a></p>
+<p><strong>Alternative Drawing Technique Videos</strong></p>
+<p><strong>Rendering and sketching</strong></p>
+<p><a href="https://www.youtube.com/watch?v=xrzwFKRTxPM">Video 58</a></p>
+<p><strong>Perspective</strong></p>
+<p><a href="https://www.youtube.com/watch?v=flVR6FqTYKc">Video 59</a></p>
+<p><strong>Shading with biros</strong></p>
+<p><a href="https://www.youtube.com/watch?v=FLrCO4K2Wkw">Video 60</a></p>
+<p><strong>Marker rendering</strong></p>
+<p><a href="https://www.youtube.com/watch?v=wWCQTOTNnwc">Video 61</a></p>
+<p><strong>How to sketch hands</strong></p>
+<p><a href="https://www.youtube.com/watch?v=Xwi_NhX2SGY">Video 62</a></p>
+<p><strong>Alternative</strong><strong>Rendering</strong><strong>Technique Videos</strong></p>
+<p><strong>Colour Theory</strong></p>
+<p><a href="https://www.youtube.com/watch?v=L1CK9bE3H_s">Video 63</a></p>
+<p><strong>Better Design pages</strong></p>
+<p><a href="https://www.youtube.com/watch?v=ZjfqWXuM-Ns">Video 64</a></p>
+<p><strong>B</strong><strong>asic Marker Pens</strong></p>
+<p><a href="https://www.youtube.com/watch?v=MdLMLMzudbM">Video 65</a></p>
+<p><strong>Advance rendering</strong></p>
+<p><a href="https://www.youtube.com/watch?v=WFW4OzNdEjQ">Video 66</a></p>
+<h2>Embedded Content</h2><div class="embed-wrap"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSAxfIG-LtQrrCnK045SiBGMwshOtJcpvV7zW8OAcJxmt_gJAVaHQcISJph8oyz3ITcQOocN6Q0gh4n/embed?start=true&amp;loop=true&amp;delayms=3000&amp;rm=minimal" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/WhSJDrp4eOE" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/U-3oPXu4o9k" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/zuUw3UMmGjc" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/ePv-9mVnTVk" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/yD7gnZu8M6s" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/XOk652I6Djo" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/IDrnj8BPp9w" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/fqtf18Win0o" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/2YtdGVzDFkw" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/yGjVnXgUpQM" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/aYZn018E2Ok" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/8wM5-1iTQ3Q" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/YVYeETOZ2ko" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/xrzwFKRTxPM" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/flVR6FqTYKc" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/FLrCO4K2Wkw" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/wWCQTOTNnwc" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/Xwi_NhX2SGY" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/L1CK9bE3H_s" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/ZjfqWXuM-Ns" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/MdLMLMzudbM" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://www.youtube.com/embed/WFW4OzNdEjQ" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://drive.google.com/file/d/1dviB8I17C_FWR05UlQPcmqW7-VA9ygyo/preview" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://drive.google.com/file/d/1QJdzZkUzDR6Cmx5-aoi7vpHZIWJp9v9N/preview" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://drive.google.com/file/d/1QWy2rYkHnibaIxwNPE7mwOROyaVHUP5g/preview" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://drive.google.com/file/d/1pv6UVOjQAoywtl72xWe1kodZg4okHkrQ/preview" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://drive.google.com/file/d/1sbLoHkbM6fAcpvAnu_KQNG7cDrl9I-TN/preview" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://drive.google.com/file/d/1BM1oUmaurk6pabMpy7DZEks80WseEW3B/preview" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://drive.google.com/file/d/10fe4N1XpMLswxjx7rWyloWmZ9WQ2JiLD/preview" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://drive.google.com/file/d/1xIw4IW6NAv0eILtq21YGxuCvTxiTCcRo/preview" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://drive.google.com/file/d/1kFVqmaBduYn1gVPQrRujG2y0aTG9Cxxu/preview" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+<div class="embed-wrap video"><iframe src="https://drive.google.com/file/d/1PtRVcNdxtAhd-HSS--gOy1xBXsUorDvf/preview" frameborder="0" allowfullscreen loading="lazy"></iframe></div>
+</div>
+</main>
+</div>
+<footer>Design &amp; Technology — Island School study resource</footer>
+</body>
+</html>
